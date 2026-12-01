@@ -27,7 +27,6 @@ For developers responsible for AI security on devices. It addresses which reques
 ## Backend Tools It Uses
 
 - `ask`: Security and data protection questions.
-- `pauhu_code`: Security implementation questions.
 - `pauhu_search`: Search security reference material.
 
 ## Example
